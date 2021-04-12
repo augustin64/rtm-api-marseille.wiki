@@ -19,7 +19,7 @@ Attributs de la classe `Line()` :
 `self.PublicCode` : Nom public de la ligne  
 `self.TypeOfLine` : type de ligne (Régulière_interne|etc)  
 `self.VehicleType` : type de véhicule (Autobus Articulé|Autobus Standard|Métro|Tramway)  
-`self.night` : Booléen sous la forme 0 ou 1, indique si le bus passe de nuit  
+`self.night` : indique si le bus passe de nuit (0|1)  
 `self.lepiloteId` : identifiant pour la sous-API lepilote  
-`self.color` : code couleur de la ligne  (#xxxxxx)
+`self.color` : code couleur de la ligne (#xxxxxx)  
 `self.sqliType` : type de véhicule dans la base de données sql (bus|metro|tram)  
