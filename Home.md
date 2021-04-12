@@ -12,14 +12,14 @@ D'autres éléments peuvent être spécifiés, il suffit d'envoyer directement l
 
 Attributs de la classe `Line()` : 
 
-self.name : Terminus 1 - Terminus 2  
-self.id : identifiant LNE  
-self.Carrier : Transporteur  
-self.Operator : Opérateur (RTM|CG13|etc)  
-self.PublicCode : Nom public de la ligne  
-self.TypeOfLine : tyep de ligne (Régulière_interne|etc)  
-self.VehicleType : type de véhicule (Autobus Articulé|Autobus Standard|Métro|Tramway)  
-self.night : Booléen sous la forme 0 ou 1, indique si le bus passe de nuit  
-self.lepiloteId : identifiant pour la sous-API lepilote  
-self.color : code couleur de la ligne  
-self.sqliType : type de véhicule dans la base de données sql (bus|metro|tram)  
+`self.name` : Terminus 1 - Terminus 2  
+`self.id` : identifiant LNE  
+`self.Carrier` : Transporteur  
+`self.Operator` : Opérateur (RTM|CG13|etc)  
+`self.PublicCode` : Nom public de la ligne  
+`self.TypeOfLine` : type de ligne (Régulière_interne|etc)  
+`self.VehicleType` : type de véhicule (Autobus Articulé|Autobus Standard|Métro|Tramway)  
+`self.night` : Booléen sous la forme 0 ou 1, indique si le bus passe de nuit  
+`self.lepiloteId` : identifiant pour la sous-API lepilote  
+`self.color` : code couleur de la ligne  (#xxxxxx)
+`self.sqliType` : type de véhicule dans la base de données sql (bus|metro|tram)  
