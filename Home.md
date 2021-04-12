@@ -1,6 +1,7 @@
-# class Line()
-* __init__ :
+## class Line()
+#### __init__ :
 entrée :
+
 {
 'id': identifiant LNE, sous le format RTM:LNE:xxx ,
 'lepiloteId': identifiant utilisé pour récupérer les horaires du transport via la sous-API lepilote,
